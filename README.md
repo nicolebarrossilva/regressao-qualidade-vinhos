@@ -41,7 +41,7 @@ O desenvolvimento do trabalho envolveu:
 - [`TF.pdf`](TF.pdf): relatório final com o desenvolvimento da análise.
 - [`referencia.bib`](referencia.bib): referências bibliográficas utilizadas.
 
-## Integrantes
+## Autores
 
 - Nicole de Barros Silva
 - Julia Folgueral
